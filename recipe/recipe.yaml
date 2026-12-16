@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: vit-pytorch
-  version: "1.26.17"
+  version: "1.27.1"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/${{ name | replace('-', '_') }}-${{ version }}.tar.gz
-  sha256: f4e2b2c8897025f4bb34e8f7fb4d6bd9f9318de921dfdb6f9283228b600ea121
+  sha256: 2be129470b5f1aaedf6bb55eafd35e9f1b78982219e899b52925b15bc566e51c
 
 build:
   number: 0
